@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: sv2webapidb
+    runtime: dotnet
+    buildCommand: dotnet publish -c Release -o ./publish
+    startCommand: dotnet ./publish/YourProjectName.dll
+    env: dotnet
